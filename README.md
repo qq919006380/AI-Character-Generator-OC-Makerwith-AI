@@ -1,2 +1,2 @@
-AI-Character Generator | OC Maker with AI
+AI Character Generator | OC Maker with AI
 
